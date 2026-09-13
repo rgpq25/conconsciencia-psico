@@ -12,7 +12,7 @@ type AboutPageProps = {
 
 export function AboutPage({ currentPath = "/quienes-somos" }: AboutPageProps) {
   return (
-    <div className="min-h-screen overflow-hidden bg-[#f8fbff]">
+    <div className="min-h-screen bg-[#f8fbff]">
       <SiteHeader currentPath={currentPath} />
       <main>
         <AboutHeroSection />

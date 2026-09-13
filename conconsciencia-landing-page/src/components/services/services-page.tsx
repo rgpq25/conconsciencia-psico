@@ -11,7 +11,7 @@ type ServicesPageProps = {
 
 export function ServicesPage({ currentPath = "/servicios" }: ServicesPageProps) {
   return (
-    <div className="min-h-screen overflow-hidden bg-[#f8fbff]">
+    <div className="min-h-screen bg-[#f8fbff]">
       <SiteHeader currentPath={currentPath} />
       <main>
         <ServicesHeroSection />

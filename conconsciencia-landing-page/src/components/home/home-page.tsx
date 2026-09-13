@@ -13,7 +13,7 @@ type HomePageProps = {
 
 export function HomePage({ currentPath = "/" }: HomePageProps) {
   return (
-    <div className="min-h-screen overflow-hidden bg-[#f8fbff]">
+    <div className="min-h-screen bg-[#f8fbff]">
       <SiteHeader currentPath={currentPath} />
       <main>
         <HeroSection />
