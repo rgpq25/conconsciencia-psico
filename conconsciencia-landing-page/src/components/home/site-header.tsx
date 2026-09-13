@@ -5,8 +5,7 @@ import { CloseIcon, MenuIcon } from "./home-illustrations";
 const navItems = [
   { href: "/", label: "Inicio" },
   { href: "/quienes-somos", label: "Quiénes somos" },
-  { href: "/#servicios", label: "Servicios" },
-  { href: "/#recursos", label: "Recursos" },
+  { href: "/servicios", label: "Servicios" },
   { href: "/#contacto", label: "Contacto" },
 ];
 
@@ -50,35 +49,37 @@ export function SiteHeader({ currentPath = "/" }: SiteHeaderProps) {
           />
         </a>
 
-        <nav
-          className="hidden items-center gap-9 text-[0.92rem] font-semibold text-[#0454a6] lg:flex"
-          aria-label="Navegación principal"
-        >
-          {navItems.map((item) => {
-            const isActive = normalizePath(item.href) === normalizedCurrentPath;
-            return (
-              <a
-                key={item.href}
-                href={item.href}
-                aria-current={isActive ? "page" : undefined}
-                className={`relative rounded-full px-1.5 py-2 transition duration-300 hover:text-[#ff5a1f] ${
-                  isActive
-                    ? "text-[#ff5a1f] after:absolute after:-bottom-1 after:left-1/2 after:h-[2px] after:w-5 after:-translate-x-1/2 after:rounded-full after:bg-[#ff5a1f]"
-                    : ""
-                }`}
-              >
-                {item.label}
-              </a>
-            );
-          })}
-        </nav>
+        <div className="hidden items-center gap-9 lg:flex">
+          <nav
+            className="flex items-center gap-9 text-[0.92rem] font-semibold text-[#0454a6]"
+            aria-label="Navegación principal"
+          >
+            {navItems.map((item) => {
+              const isActive = normalizePath(item.href) === normalizedCurrentPath;
+              return (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  aria-current={isActive ? "page" : undefined}
+                  className={`relative rounded-full px-1.5 py-2 transition duration-300 hover:text-[#ff5a1f] ${
+                    isActive
+                      ? "text-[#ff5a1f] after:absolute after:-bottom-1 after:left-1/2 after:h-[2px] after:w-5 after:-translate-x-1/2 after:rounded-full after:bg-[#ff5a1f]"
+                      : ""
+                  }`}
+                >
+                  {item.label}
+                </a>
+              );
+            })}
+          </nav>
 
-        <a
-          href="/#contacto"
-          className="hidden items-center justify-center rounded-full bg-[#ff5a1f] px-5 py-3 text-sm font-extrabold text-white shadow-[0_14px_28px_rgba(255,90,31,0.28)] transition duration-300 hover:-translate-y-0.5 hover:bg-[#ff6c36] sm:px-7 lg:inline-flex lg:px-8 lg:py-4 lg:text-base"
-        >
-          Agenda tu sesión
-        </a>
+          <a
+            href="/#contacto"
+            className="inline-flex items-center justify-center rounded-full bg-[#ff5a1f] px-8 py-4 text-base font-extrabold text-white shadow-[0_14px_28px_rgba(255,90,31,0.28)] transition duration-300 hover:-translate-y-0.5 hover:bg-[#ff6c36]"
+          >
+            Agenda tu sesión
+          </a>
+        </div>
 
         <button
           type="button"

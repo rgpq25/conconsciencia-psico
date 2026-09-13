@@ -27,7 +27,7 @@ export function ServiceCard({ title, description, icon, tone }: ServiceCardProps
         {description}
       </p>
       <a
-        href="#contacto"
+        href="/servicios"
         aria-label={`Ver más sobre ${title}`}
         className="shrink-0 rounded-full p-1 text-[#0454a6] transition duration-300 hover:text-[#ff5a1f] md:mt-5 md:inline-flex md:items-center md:gap-2 md:px-2 md:py-1 md:text-[0.86rem] md:font-extrabold"
       >

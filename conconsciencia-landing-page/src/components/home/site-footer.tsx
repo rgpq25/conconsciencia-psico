@@ -1,10 +1,9 @@
-import { SocialIcon } from "./home-illustrations";
+import { MailIcon, PhoneIcon, PinIcon, SocialIcon } from "./home-illustrations";
 
 const footerLinks = [
   { href: "/", label: "Inicio" },
   { href: "/quienes-somos", label: "Quiénes somos" },
-  { href: "/#servicios", label: "Servicios" },
-  { href: "/#recursos", label: "Recursos" },
+  { href: "/servicios", label: "Servicios" },
   { href: "/#contacto", label: "Contacto" },
 ];
 
@@ -32,16 +31,16 @@ export function SiteFooter() {
         <div>
           <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#0454a6]">Contacto</h2>
           <ul className="mt-4 space-y-3 text-sm font-semibold text-[#315a82]">
-            <li className="flex gap-3">
-              <span aria-hidden="true" className="min-w-7 text-xs font-extrabold uppercase text-[#0454a6]">Tel</span>
+            <li className="flex items-center gap-3">
+              <PhoneIcon aria-hidden="true" className="size-4 shrink-0 text-[#0454a6]" />
               <a href="tel:+573001234567" className="hover:text-[#ff5a1f]">+57 300 123 4567</a>
             </li>
-            <li className="flex gap-3">
-              <span aria-hidden="true" className="min-w-7 text-xs font-extrabold uppercase text-[#0454a6]">Mail</span>
+            <li className="flex items-center gap-3">
+              <MailIcon aria-hidden="true" className="size-4 shrink-0 text-[#0454a6]" />
               <a href="mailto:hola@conconsciencia.com" className="hover:text-[#ff5a1f]">hola@conconsciencia.com</a>
             </li>
-            <li className="flex gap-3">
-              <span aria-hidden="true" className="min-w-7 text-xs font-extrabold uppercase text-[#0454a6]">Dir</span>
+            <li className="flex items-center gap-3">
+              <PinIcon aria-hidden="true" className="size-4 shrink-0 text-[#0454a6]" />
               <span>Calle 45 # 22-10, Medellín, Colombia</span>
             </li>
           </ul>

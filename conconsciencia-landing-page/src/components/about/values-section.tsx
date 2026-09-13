@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { SproutLineIcon } from "../home/home-illustrations";
+import { HeartTinyIcon, SproutLineIcon } from "../home/home-illustrations";
 import { SectionHeading } from "../home/section-heading";
 import { HeartFilledIcon, MedalIcon, ShieldIcon, TwoPeopleIcon } from "./about-illustrations";
 
@@ -9,35 +9,50 @@ type Value = {
   icon: ReactNode;
 };
 
-const values: Value[] = [
-  {
-    title: "Empatía",
-    description: "Escuchamos con el corazón.",
-    icon: <HeartFilledIcon className="size-7 text-[#ff5a1f] md:size-9" />,
-  },
-  {
-    title: "Confidencialidad",
-    description: "Respetamos tu historia con total discreción.",
-    icon: <ShieldIcon className="size-7 text-[#0454a6] md:size-9" />,
-  },
-  {
-    title: "Profesionalismo",
-    description: "Trabajamos con ética, formación y compromiso.",
-    icon: <MedalIcon className="size-7 text-[#0454a6] md:size-9" />,
-  },
-  {
-    title: "Respeto",
-    description: "Valoramos tu proceso, tus tiempos y decisiones.",
-    icon: <SproutLineIcon className="size-7 text-[#0454a6] md:size-9" />,
-  },
-  {
-    title: "Cercanía",
-    description: "Creamos un vínculo cálido y humano.",
-    icon: <TwoPeopleIcon className="size-7 text-[#0454a6] md:size-9" />,
-  },
-];
+type ValuesSectionProps = {
+  title?: string;
+  /**
+   * Both "Lo que nos guía" (about page) and "¿Por qué elegirnos?" (services
+   * page) draw Empatía as the same blue outline heart as the rest of the
+   * icons. Pass "filled" to get the earlier solid-orange-heart look back.
+   */
+  empathyIcon?: "filled" | "outline";
+};
 
-export function ValuesSection() {
+export function ValuesSection({ title = "Lo que nos guía", empathyIcon = "outline" }: ValuesSectionProps) {
+  const values: Value[] = [
+    {
+      title: "Empatía",
+      description: "Escuchamos con el corazón.",
+      icon:
+        empathyIcon === "outline" ? (
+          <HeartTinyIcon className="size-7 text-[#0454a6] md:size-9" />
+        ) : (
+          <HeartFilledIcon className="size-7 text-[#ff5a1f] md:size-9" />
+        ),
+    },
+    {
+      title: "Confidencialidad",
+      description: "Respetamos tu historia con total discreción.",
+      icon: <ShieldIcon className="size-7 text-[#0454a6] md:size-9" />,
+    },
+    {
+      title: "Profesionalismo",
+      description: "Trabajamos con ética, formación y compromiso.",
+      icon: <MedalIcon className="size-7 text-[#0454a6] md:size-9" />,
+    },
+    {
+      title: "Respeto",
+      description: "Valoramos tu proceso, tus tiempos y decisiones.",
+      icon: <SproutLineIcon className="size-7 text-[#0454a6] md:size-9" />,
+    },
+    {
+      title: "Cercanía",
+      description: "Creamos un vínculo cálido y humano.",
+      icon: <TwoPeopleIcon className="size-7 text-[#0454a6] md:size-9" />,
+    },
+  ];
+
   return (
     <section className="relative bg-[#fbfdff] px-5 py-16 sm:px-8 lg:px-10 lg:py-20">
       <img
@@ -52,7 +67,7 @@ export function ValuesSection() {
         aria-hidden="true"
         className="pointer-events-none absolute right-0 top-0 hidden w-72 max-w-none md:block"
       />
-      <SectionHeading title="Lo que nos guía" />
+      <SectionHeading title={title} />
 
       <div className="relative z-10 mx-auto mt-10 flex max-w-6xl flex-col md:grid md:grid-cols-5">
         {values.map((value, index) => (
