@@ -54,7 +54,7 @@ export function ValuesSection({ title = "Lo que nos guía", empathyIcon = "outli
   ];
 
   return (
-    <section className="relative bg-[#fbfdff] px-5 py-16 sm:px-8 lg:px-10 lg:py-20">
+    <section className="relative bg-[#fbfdff] px-5 py-10 sm:px-8 lg:px-10 lg:py-14">
       <img
         src="/illustrations/pale-leaf-spray-left.svg"
         alt=""

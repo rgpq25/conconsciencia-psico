@@ -29,7 +29,7 @@ const services: ServiceRowData[] = [
 
 export function ServicesListSection() {
   return (
-    <section id="servicios" className="relative bg-gradient-to-b from-[#fbfdff] via-[#f8fbff] to-[#fbfdff] px-5 pb-16 pt-6 sm:px-8 lg:px-10 lg:pb-20 lg:pt-8">
+    <section id="servicios" className="relative bg-gradient-to-b from-[#fbfdff] via-[#f8fbff] to-[#fbfdff] px-5 pb-10 pt-2 sm:px-8 lg:px-10 lg:pb-14 lg:pt-4">
       <img
         src="/illustrations/pale-leaf-spray-left.svg"
         alt=""

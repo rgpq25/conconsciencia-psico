@@ -38,7 +38,7 @@ const team: TeamMember[] = [
 
 export function TeamSection() {
   return (
-    <section id="quienes-somos-equipo" className="relative bg-gradient-to-b from-[#fbfdff] via-[#f8fbff] to-[#fbfdff] px-5 pb-16 pt-4 sm:px-8 lg:px-10 lg:pb-20">
+    <section id="quienes-somos-equipo" className="relative bg-gradient-to-b from-[#fbfdff] via-[#f8fbff] to-[#fbfdff] px-5 pb-10 pt-10 sm:px-8 lg:px-10 lg:pb-14 lg:pt-14">
       <SectionHeading
         title="Nuestro equipo"
         subtitle="Un equipo de profesionales comprometidos con acompañarte con cercanía, calidez y una mirada profesional."
