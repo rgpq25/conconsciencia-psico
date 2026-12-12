@@ -49,13 +49,8 @@ export function SiteFooter() {
         </div>
       </div>
 
-      <div className="mx-auto mt-4 flex max-w-7xl flex-col gap-2 px-5 text-xs font-semibold text-[#7b92a8] sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-12">
-        <p>&copy; 2024 ConConsciencia Centro Psicológico. Todos los derechos reservados.</p>
-        <p>
-          <a href="/#contacto" className="hover:text-[#ff5a1f]">Política de privacidad</a>
-          <span className="mx-3">|</span>
-          <a href="/#contacto" className="hover:text-[#ff5a1f]">Términos y condiciones</a>
-        </p>
+      <div className="mx-auto mt-4 max-w-7xl px-5 text-center text-xs font-semibold text-[#7b92a8] sm:px-8 lg:px-12">
+        <p>&copy; 2026 ConConsciencia Centro Psicológico. Todos los derechos reservados.</p>
       </div>
     </footer>
   );
