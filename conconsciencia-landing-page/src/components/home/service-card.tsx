@@ -10,12 +10,12 @@ type ServiceCardProps = {
 export function ServiceCard({ title, description, icon, tone }: ServiceCardProps) {
   const toneClasses =
     tone === "peach"
-      ? "from-[#fff0e7] via-[#fff8f4] to-[#fff3eb] text-[#ff5a1f]"
-      : "from-[#eaf3f8] via-[#f7fbfe] to-[#eaf3f8] text-[#4d91c8]";
+      ? "bg-[#fdefe6] text-[#ff5a1f]"
+      : "bg-[#e7edf3] text-[#4d91c8]";
 
   return (
     <article
-      className={`group flex flex-row items-center gap-4 rounded-[1.25rem] border border-white/80 bg-gradient-to-b ${toneClasses} px-5 py-4 text-left shadow-[0_18px_42px_rgba(43,79,118,0.08)] transition duration-500 hover:-translate-y-1 hover:shadow-[0_26px_52px_rgba(43,79,118,0.13)] md:min-h-[17rem] md:flex-col md:items-center md:gap-0 md:py-7 md:text-center`}
+      className={`group flex flex-row items-center gap-4 rounded-[1.25rem] ${toneClasses} px-5 py-4 text-left shadow-[0_6px_16px_rgba(43,79,118,0.05)] transition duration-500 hover:-translate-y-1 hover:shadow-[0_16px_32px_rgba(43,79,118,0.1)] md:min-h-[17rem] md:flex-col md:items-center md:gap-0 md:py-7 md:text-center`}
     >
       <div className="grid size-11 shrink-0 place-items-center transition duration-500 group-hover:scale-105 md:mb-5 md:size-20">
         {icon}
