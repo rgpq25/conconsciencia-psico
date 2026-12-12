@@ -87,40 +87,75 @@ export function SiteHeader({ currentPath = "/" }: SiteHeaderProps) {
           aria-expanded={isMenuOpen}
           aria-controls="mobile-nav"
           aria-label={isMenuOpen ? "Cerrar menú" : "Abrir menú"}
-          className="grid size-11 place-items-center rounded-full text-[#0454a6] transition duration-300 hover:bg-[#eef5fb] lg:hidden"
+          className="relative grid size-11 place-items-center rounded-full text-[#0454a6] transition duration-300 hover:bg-[#eef5fb] lg:hidden"
         >
-          {isMenuOpen ? <CloseIcon className="size-6" /> : <MenuIcon className="size-6" />}
+          <MenuIcon
+            className={`absolute size-6 transition duration-300 ${
+              isMenuOpen ? "rotate-90 scale-50 opacity-0" : "rotate-0 scale-100 opacity-100"
+            }`}
+          />
+          <CloseIcon
+            className={`absolute size-6 transition duration-300 ${
+              isMenuOpen ? "rotate-0 scale-100 opacity-100" : "-rotate-90 scale-50 opacity-0"
+            }`}
+          />
         </button>
       </div>
 
-      {isMenuOpen ? (
+      {/* Always rendered so it can animate both ways: the grid row eases
+          between 0fr and 1fr, and `inert` keeps the closed menu out of the
+          tab order and the accessibility tree. Positioned below the header so
+          it overlays the page instead of pushing it down. */}
+      <div
+        className={`absolute inset-x-0 top-full grid transition-[grid-template-rows] duration-300 ease-out lg:hidden ${
+          isMenuOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+        }`}
+      >
         <nav
           id="mobile-nav"
-          className="border-t border-[#d9e6f2]/80 bg-white/98 px-5 pb-6 pt-4 shadow-[0_18px_28px_rgba(43,79,118,0.08)] sm:px-8 lg:hidden"
+          inert={!isMenuOpen}
+          className={`overflow-hidden bg-white transition-shadow duration-300 ${
+            isMenuOpen ? "shadow-[0_18px_28px_rgba(43,79,118,0.12)]" : "shadow-none"
+          }`}
           aria-label="Navegación móvil"
         >
-          <ul className="flex flex-col gap-1 text-base font-semibold text-[#0454a6]">
-            {navItems.map((item) => {
-              const isActive = normalizePath(item.href) === normalizedCurrentPath;
-              return (
-                <li key={item.href}>
-                  <a
-                    href={item.href}
-                    aria-current={isActive ? "page" : undefined}
-                    onClick={() => setIsMenuOpen(false)}
-                    className={`block rounded-xl px-3 py-3 transition duration-300 hover:bg-[#eef5fb] hover:text-[#ff5a1f] ${
-                      isActive ? "text-[#ff5a1f]" : ""
+          <div className="border-t border-[#d9e6f2]/80 px-5 pb-6 pt-4 sm:px-8">
+            <ul className="flex flex-col gap-1 text-base font-semibold text-[#0454a6]">
+              {navItems.map((item, index) => {
+                const isActive = normalizePath(item.href) === normalizedCurrentPath;
+                return (
+                  <li
+                    key={item.href}
+                    className={`transition duration-300 ease-out ${
+                      isMenuOpen ? "translate-y-0 opacity-100" : "-translate-y-2 opacity-0"
                     }`}
+                    style={{ transitionDelay: isMenuOpen ? `${60 + index * 45}ms` : "0ms" }}
                   >
-                    {item.label}
-                  </a>
-                </li>
-              );
-            })}
-          </ul>
-          <AppointmentButton className="mt-4 w-full" />
+                    <a
+                      href={item.href}
+                      aria-current={isActive ? "page" : undefined}
+                      onClick={() => setIsMenuOpen(false)}
+                      className={`block rounded-xl px-3 py-3 transition duration-300 hover:bg-[#eef5fb] hover:text-[#ff5a1f] ${
+                        isActive ? "text-[#ff5a1f]" : ""
+                      }`}
+                    >
+                      {item.label}
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+            <div
+              className={`transition duration-300 ease-out ${
+                isMenuOpen ? "translate-y-0 opacity-100" : "-translate-y-2 opacity-0"
+              }`}
+              style={{ transitionDelay: isMenuOpen ? `${60 + navItems.length * 45}ms` : "0ms" }}
+            >
+              <AppointmentButton className="mt-4 w-full" />
+            </div>
+          </div>
         </nav>
-      ) : null}
+      </div>
     </header>
   );
 }
