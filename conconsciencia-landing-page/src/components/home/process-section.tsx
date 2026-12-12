@@ -51,7 +51,7 @@ const processSteps: ProcessStep[] = [
 
 export function ProcessSection() {
   return (
-    <section id="recursos" className="relative bg-[#fbfdff] px-5 py-12 sm:px-8 lg:px-10 lg:py-[4.5rem]">
+    <section id="recursos" className="relative bg-[#fbfdff] px-5 py-10 sm:px-8 lg:px-10 lg:py-14">
       <SectionHeading title="¿Cómo conectar con nosotros?" />
       <div className="mx-auto mt-9 grid max-w-7xl items-center gap-10 lg:grid-cols-[0.95fr_1.05fr]">
         <div className="relative z-10 lg:pl-32">

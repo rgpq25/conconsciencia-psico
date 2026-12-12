@@ -3,7 +3,7 @@ import { SectionHeading } from "./section-heading";
 
 export function AboutSection() {
   return (
-    <section className="bg-gradient-to-b from-[#fbfdff] via-[#f8fbff] to-[#fbfdff] px-5 py-10 sm:px-8 lg:px-10">
+    <section className="bg-gradient-to-b from-[#fbfdff] via-[#f8fbff] to-[#fbfdff] px-5 py-6 sm:px-8 lg:px-10 lg:py-8">
       <div className="mx-auto grid max-w-7xl items-center gap-8 rounded-[2.3rem] bg-white/40 px-6 py-8 shadow-[0_20px_60px_rgba(46,86,125,0.05)] sm:px-10 lg:grid-cols-[0.95fr_1.05fr] lg:px-14 lg:py-10">
         <div>
           <img

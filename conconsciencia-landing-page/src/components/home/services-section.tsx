@@ -28,7 +28,7 @@ const services: Service[] = [
 
 export function ServicesSection() {
   return (
-    <section id="servicios" className="relative bg-gradient-to-b from-[#fbfdff] via-[#f8fbff] to-[#fbfdff] px-5 py-16 sm:px-8 lg:px-10 lg:py-20">
+    <section id="servicios" className="relative bg-gradient-to-b from-[#fbfdff] via-[#f8fbff] to-[#fbfdff] px-5 py-10 sm:px-8 lg:px-10 lg:py-14">
       <SectionHeading title="Nuestros servicios" />
       <div className="relative z-10 mx-auto mt-9 grid max-w-3xl gap-3 sm:grid-cols-2 md:gap-6">
         {services.map((service) => (

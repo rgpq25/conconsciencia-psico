@@ -2,7 +2,7 @@ import { SectionHeading } from "./section-heading";
 
 export function FeaturesSection() {
   return (
-    <section className="relative bg-[#fbfdff] px-5 pb-[4.5rem] pt-6 sm:px-8 lg:px-10 lg:pb-24">
+    <section className="relative bg-[#fbfdff] px-5 pb-10 pt-6 sm:px-8 lg:px-10 lg:pb-14">
       <img
         src="/illustrations/pale-leaf-spray-left.svg"
         alt=""
