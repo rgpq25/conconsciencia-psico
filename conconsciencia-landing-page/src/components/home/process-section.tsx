@@ -20,7 +20,7 @@ const processSteps: ProcessStep[] = [
   {
     number: 1,
     title: "Primer contacto",
-    description: "Escríbenos o llámanos. Cuéntanos brevemente tu situación y te orientaremos sobre el proceso.",
+    description: "Escríbenos por WhatsApp. Cuéntanos brevemente tu situación y te orientaremos sobre el proceso.",
     icon: <ChatIcon className="size-8" />,
   },
   {
@@ -31,27 +31,27 @@ const processSteps: ProcessStep[] = [
   },
   {
     number: 3,
-    title: "Plan de trabajo",
-    description: "Diseñamos juntos un plan terapéutico personalizado y con objetivos claros.",
+    title: "Atención personalizada",
+    description: "Diseñamos juntos un plan terapéutico y con objetivos claros.",
     icon: <TargetIcon className="size-8" />,
   },
   {
     number: 4,
     title: "Sesiones terapéuticas",
-    description: "Te acompañamos en un proceso profesional, seguro y respetuoso de tu ritmo.",
+    description: "Te acompañamos en un proceso profesional, seguro y respetuoso.",
     icon: <PersonIcon className="size-8" />,
   },
   {
     number: 5,
-    title: "Seguimiento y crecimiento",
-    description: "Evaluamos avances y ajustamos el proceso para seguir impulsando tu bienestar.",
+    title: "Seguimiento",
+    description: "Juntos revisamos tus avances y dificultades, y nos aseguramos que las estrategias y objetivos planteados continúen enfocados en tus necesidades.",
     icon: <SproutLineIcon className="size-8" />,
   },
 ];
 
 export function ProcessSection() {
   return (
-    <section id="recursos" className="relative bg-[#fbfdff] px-5 py-12 sm:px-8 lg:px-10 lg:py-[4.5rem]">
+    <section id="recursos" className="relative bg-[#fbfdff] px-5 py-10 sm:px-8 lg:px-10 lg:py-14">
       <SectionHeading title="¿Cómo conectar con nosotros?" />
       <div className="mx-auto mt-9 grid max-w-7xl items-center gap-10 lg:grid-cols-[0.95fr_1.05fr]">
         <div className="relative z-10 lg:pl-32">

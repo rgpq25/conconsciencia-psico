@@ -1,10 +1,12 @@
 # ConConsciencia – Textos (Modificado)
 
 > ✏️ = texto cambiado respecto al original · 🆕 = elemento nuevo (no estaba en el original)
+>
+> ✅ = sección ya actualizada en el sitio · ⬜ = pendiente
 
 ## Página: Home
 
-### Hero
+### ✅ Hero
 
 | Elemento | Texto |
 |---|---|
@@ -13,7 +15,7 @@
 | Botón CTA | Agenda tu sesión |
 | ✏️ Nota de confianza | Espacio seguro, confidencial y personalizado |
 
-### Que hacemos?
+### ✅ Que hacemos?
 
 | Elemento | Texto |
 |---|---|
@@ -29,7 +31,7 @@
 > 💬 **Comentario – Tarjeta 1 - Título** (Ximena Minaya Aguirre, 04/09/2026):
 > Yo quitaría este apartado. Lo que agregaría seria una foto de nosotros 3 como equipo.
 
-### Servicios
+### ✅ Servicios
 
 | Elemento | Texto |
 |---|---|
@@ -48,7 +50,7 @@
 > 💬 **Comentario – Servicio 3 - Título** (Ximena Minaya Aguirre, 04/09/2026):
 > Todo esto se eliminaria, solo tendriamos 2 servicios: consejeria y psicoterapia
 
-### Proceso de onboarding
+### ✅ Proceso de onboarding
 
 | Elemento | Texto |
 |---|---|
@@ -64,7 +66,7 @@
 | ✏️ Paso 5 - Título | Seguimiento |
 | ✏️ Paso 5 - Descripción | Juntos revisamos tus avances y dificultades, y nos aseguramos que las estrategias y objetivos planteados continúen enfocados en tus necesidades. |
 
-### Sobre nosotros
+### ✅ Sobre nosotros
 
 | Elemento | Texto |
 |---|---|
@@ -72,7 +74,7 @@
 | ✏️ Párrafo 1 | Somos un equipo de profesionales comprometidos con acompañarte desde la empatía, el respeto y la consciencia.<br><br>Creemos que el cambio comienza cuando podemos detenernos, tomamos consciencia de lo que nos sucede y comprendemos cómo nuestros pensamientos influyen en nuestras emociones y comportamientos.<br><br>Nuestro propósito es brindarte un espacio seguro para explorar lo que estás viviendo, adquirir nuevas herramientas y construir cambios que sean significativos para ti. |
 | Botón CTA | Conoce más sobre nosotros |
 
-### CTA final
+### ✅ CTA final
 
 | Elemento | Texto |
 |---|---|
@@ -80,7 +82,7 @@
 | Subtítulo | Estamos aquí para acompañarte. |
 | Botón | Agenda tu sesión |
 
-### Footer
+### ✅ Footer
 
 | Elemento | Texto |
 |---|---|
@@ -105,7 +107,7 @@
 
 ## Página: Sobre nosotros
 
-### Hero / Quiénes somos
+### ✅ Hero / Quiénes somos
 
 | Elemento | Texto |
 |---|---|
@@ -114,7 +116,7 @@
 | ✏️ Descripción | Somos un centro psicológico comprometido con tu bienestar emocional. Desde un enfoque basado en la Terapia Racional Emotiva Conductual (TREC), te ofrecemos un espacio seguro, cercano y libre de juicios, donde puedas comprender lo que estás experimentando y explorar cómo tus pensamientos, emociones y comportamientos influyen en la manera en que afrontas las distintas situaciones de tu vida.<br><br>Mediante un acompañamiento personalizado, trabajamos en identificar y cuestionar aquellas creencias que pueden estar generandote malestar, desarrollando formas de pensar más racionales y herramientas que puedas aplicar en tu día a día.<br><br>Nuestro objetivo es que puedas llevarte recursos que te permitan afrontar futuras dificultades con mayor autonomía y consciencia, hasta convertirte, poco a poco, en tu propio terapeuta. |
 | ✏️ Nota de confianza | Espacio seguro, confidencial y personalizado |
 
-### Nuestro propósito
+### ✅ Nuestro propósito
 
 | Elemento | Texto |
 |---|---|
@@ -125,7 +127,7 @@
 | Tarjeta Visión - Título | Visión |
 | ✏️ Tarjeta Visión - Descripción | En los próximos 5 años, buscamos consolidarnos como un proyecto cercano y confiable de bienestar psicológico, ayudando a las personas a comprender sus emociones, cuestionar pensamientos que les generan malestar y desarrollar una forma más racional y flexible de afrontar la vida. |
 
-### Lo que nos guía
+### ✅ Lo que nos guía
 
 | Elemento | Texto |
 |---|---|
@@ -141,7 +143,7 @@
 | Valor 5 - Título | Cercanía |
 | ✏️ Valor 5 - Descripción | Construimos un vínculo terapéutico cálido y genuino. |
 
-### Nuestro equipo
+### ✅ Nuestro equipo
 
 | Elemento | Texto |
 |---|---|
@@ -166,7 +168,7 @@
 > 💬 **Comentario – Miembro 4 - Nombre** (Ximena Minaya Aguirre, 04/09/2026):
 > eliminar esto
 
-### CTA final
+### ✅ CTA final
 
 | Elemento | Texto |
 |---|---|
@@ -176,7 +178,7 @@
 
 ## Página: Servicios
 
-### Hero / Servicios
+### ✅ Hero / Servicios
 
 | Elemento | Texto |
 |---|---|
@@ -186,7 +188,7 @@
 | ✏️ Nota de confianza | Espacio seguro, confidencial y personalizado |
 | ✏️ Texto de ilustración | - sin texto dentro de la imagen |
 
-### Nuestros servicios
+### ✅ Nuestros servicios
 
 | Elemento | Texto |
 |---|---|
@@ -248,7 +250,7 @@
 > 💬 **Comentario – Servicio 4 - Título** (Ximena Minaya Aguirre, 16/09/2026):
 > Todo esto se elimina.
 
-### CTA final
+### ✅ CTA final
 
 | Elemento | Texto |
 |---|---|

@@ -258,6 +258,37 @@ export function BranchAccent(props: IconProps) {
   );
 }
 
+// Soft filled leaves along a slanted stem, as in the mobile hero mockup.
+// Each leaf is [x, y, angle in degrees, length], attached to the stem.
+const sprigLeaves: [number, number, number, number][] = [
+  [57, 124, -138, 32],
+  [55, 112, -48, 30],
+  [50, 98, -140, 32],
+  [48, 86, -50, 30],
+  [43, 72, -142, 30],
+  [41, 60, -54, 28],
+  [36, 47, -145, 27],
+  [33, 35, -58, 25],
+  [26, 16, -108, 24],
+];
+
+export function LeafSprig(props: IconProps) {
+  return (
+    <svg viewBox="0 -10 100 155" fill="none" aria-hidden="true" {...props}>
+      <path d="M60 143C52 100 40 60 23 9" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" opacity=".7" />
+      {sprigLeaves.map(([x, y, angle, length]) => (
+        <path
+          key={`${x}-${y}`}
+          d={`M0 0C${length * 0.25} ${-length * 0.22} ${length * 0.72} ${-length * 0.22} ${length} 0C${length * 0.72} ${length * 0.22} ${length * 0.25} ${length * 0.22} 0 0Z`}
+          transform={`translate(${x} ${y}) rotate(${angle})`}
+          fill="currentColor"
+          fillOpacity=".6"
+        />
+      ))}
+    </svg>
+  );
+}
+
 export function SocialIcon({ kind, ...props }: IconProps & { kind: "instagram" | "facebook" | "youtube" | "whatsapp" }) {
   return (
     <svg viewBox="0 0 32 32" fill="none" aria-hidden="true" {...props}>

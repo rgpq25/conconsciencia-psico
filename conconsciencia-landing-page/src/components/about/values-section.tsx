@@ -23,7 +23,7 @@ export function ValuesSection({ title = "Lo que nos guía", empathyIcon = "outli
   const values: Value[] = [
     {
       title: "Empatía",
-      description: "Escuchamos con el corazón.",
+      description: "Comprendemos tu experiencia desde una mirada humana y sin juicios.",
       icon:
         empathyIcon === "outline" ? (
           <HeartTinyIcon className="size-7 text-[#0454a6] md:size-9" />
@@ -33,28 +33,28 @@ export function ValuesSection({ title = "Lo que nos guía", empathyIcon = "outli
     },
     {
       title: "Confidencialidad",
-      description: "Respetamos tu historia con total discreción.",
+      description: "Cuidamos tu historia en un espacio seguro y de confianza.",
       icon: <ShieldIcon className="size-7 text-[#0454a6] md:size-9" />,
     },
     {
       title: "Profesionalismo",
-      description: "Trabajamos con ética, formación y compromiso.",
+      description: "Acompañamos cada proceso desde la ética, la formación continua y el compromiso con tu bienestar.",
       icon: <MedalIcon className="size-7 text-[#0454a6] md:size-9" />,
     },
     {
       title: "Respeto",
-      description: "Valoramos tu proceso, tus tiempos y decisiones.",
+      description: "Reconocemos que cada persona tiene su propio ritmo, necesidades y decisiones.",
       icon: <SproutLineIcon className="size-7 text-[#0454a6] md:size-9" />,
     },
     {
       title: "Cercanía",
-      description: "Creamos un vínculo cálido y humano.",
+      description: "Construimos un vínculo terapéutico cálido y genuino.",
       icon: <TwoPeopleIcon className="size-7 text-[#0454a6] md:size-9" />,
     },
   ];
 
   return (
-    <section className="relative bg-[#fbfdff] px-5 py-16 sm:px-8 lg:px-10 lg:py-20">
+    <section className="relative bg-[#fbfdff] px-5 py-10 sm:px-8 lg:px-10 lg:py-14">
       <img
         src="/illustrations/pale-leaf-spray-left.svg"
         alt=""

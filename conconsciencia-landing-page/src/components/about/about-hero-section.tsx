@@ -13,15 +13,23 @@ export function AboutHeroSection() {
           <p className="text-sm font-extrabold text-[#ff5a1f]">Quiénes somos</p>
           <span className="mt-2 block h-[3px] w-10 rounded-full bg-[#ff5a1f]" aria-hidden="true" />
           <h1 className="mt-5 font-(family-name:--font-display) text-[2rem] leading-[1.14] tracking-[-0.02em] text-[#0454a6] sm:text-[2.6rem] lg:text-[clamp(3rem,4.4vw,4rem)] lg:leading-[1.02] lg:tracking-[-0.04em]">
-            Somos un equipo que camina contigo hacia tu{" "}
-            <span className="text-[#ff5a1f]">bienestar.</span>
+            Tu proceso merece un{" "}
+            <span className="text-[#ff5a1f]">espacio seguro</span>
           </h1>
-          <p className="mt-7 max-w-[34rem] text-[1.02rem] font-semibold leading-8 text-[#244c78]">
-            ConConsciencia es un centro psicológico comprometido con acompañar a las personas en sus procesos emocionales y de crecimiento personal. Escuchamos sin juicio, comprendemos con empatía y ofrecemos herramientas prácticas para transformar vidas.
-          </p>
+          <div className="mt-7 max-w-[36rem] space-y-4 text-[1.02rem] font-semibold leading-7 text-[#244c78]">
+            <p>
+              Somos un centro psicológico comprometido con tu bienestar emocional. Desde un enfoque basado en la Terapia Racional Emotiva Conductual (TREC), te ofrecemos un espacio seguro, cercano y libre de juicios, donde puedas comprender lo que estás experimentando y explorar cómo tus pensamientos, emociones y comportamientos influyen en la manera en que afrontas las distintas situaciones de tu vida.
+            </p>
+            <p>
+              Mediante un acompañamiento personalizado, trabajamos en identificar y cuestionar aquellas creencias que pueden estar generándote malestar, desarrollando formas de pensar más racionales y herramientas que puedas aplicar en tu día a día.
+            </p>
+            <p>
+              Nuestro objetivo es que puedas llevarte recursos que te permitan afrontar futuras dificultades con mayor autonomía y consciencia, hasta convertirte, poco a poco, en tu propio terapeuta.
+            </p>
+          </div>
           <p className="mt-8 flex items-center gap-2 text-sm font-bold text-[#315a82]">
             <HeartTinyIcon className="size-5 text-[#5f93be]" />
-            Atención cálida, confidencial y personalizada
+            Espacio seguro, confidencial y personalizado
           </p>
         </div>
 

@@ -1,41 +1,8 @@
-import type { ReactNode } from "react";
-import { IconCard } from "./icon-card";
-import {
-  BloomIcon,
-  GrowthIcon,
-  PeopleCareIcon,
-} from "./home-illustrations";
 import { SectionHeading } from "./section-heading";
-
-type Feature = {
-  title: string;
-  description: string;
-  icon: ReactNode;
-  tone?: "blue" | "peach";
-};
-
-const features: Feature[] = [
-  {
-    title: "Acompañamiento psicológico",
-    description: "Escucha profesional y contención emocional en cada etapa de tu vida.",
-    icon: <PeopleCareIcon className="size-8 md:size-14" />,
-  },
-  {
-    title: "Bienestar emocional",
-    description: "Trabajamos en tu equilibrio interior para que vivas con más calma y plenitud.",
-    icon: <BloomIcon className="size-9 md:size-16" />,
-    tone: "peach",
-  },
-  {
-    title: "Desarrollo personal",
-    description: "Te ayudamos a descubrir tu potencial y a construir relaciones más sanas contigo y con los demás.",
-    icon: <GrowthIcon className="size-8 md:size-[3.75rem]" />,
-  },
-];
 
 export function FeaturesSection() {
   return (
-    <section className="relative bg-[#fbfdff] px-5 pb-[4.5rem] pt-6 sm:px-8 lg:px-10 lg:pb-24">
+    <section className="relative bg-[#fbfdff] px-5 pb-10 pt-6 sm:px-8 lg:px-10 lg:pb-14">
       <img
         src="/illustrations/pale-leaf-spray-left.svg"
         alt=""
@@ -50,13 +17,19 @@ export function FeaturesSection() {
       />
       <SectionHeading
         title="¿Qué hacemos?"
-        subtitle="Somos un centro psicológico comprometido con tu bienestar integral. Ofrecemos un espacio seguro para escucharte, acompañarte y brindarte herramientas que impulsen tu crecimiento personal."
+        subtitle="Somos un centro psicológico comprometido con tu bienestar emocional. Te ofrecemos un espacio seguro para acompañarte y brindarte herramientas que te permitan convertirte en tu propio terapeuta."
         className="max-w-3xl"
       />
-      <div className="relative z-10 mx-auto mt-10 grid max-w-5xl gap-7 md:grid-cols-3">
-        {features.map((feature) => (
-          <IconCard key={feature.title} {...feature} />
-        ))}
+      <div className="reveal-soft relative z-10 mx-auto mt-6 max-w-4xl">
+        <div className="absolute -inset-3 rounded-[2.5rem] bg-[#dcebf6]/60 blur-xl" aria-hidden="true" />
+        <img
+          src="/photos/home-team.png"
+          alt="El equipo de ConConsciencia"
+          className="relative aspect-[2/1] w-full rounded-[2rem] object-cover object-[50%_20%] shadow-[0_28px_42px_rgba(22,72,116,0.12)]"
+          width="600"
+          height="399"
+          loading="lazy"
+        />
       </div>
     </section>
   );
