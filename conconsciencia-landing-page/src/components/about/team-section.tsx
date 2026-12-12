@@ -11,35 +11,27 @@ type TeamMember = {
 
 const team: TeamMember[] = [
   {
-    name: "Laura Gómez",
-    role: "Psicóloga Clínica",
-    bio: "Especialista en terapia individual y manejo emocional.",
-    image: "/illustrations/team-laura.svg",
-    width: 185,
-    height: 167,
-  },
-  {
-    name: "Juan Esteban Ríos",
-    role: "Psicólogo Clínico",
-    bio: "Enfocado en terapia de pareja y resolución de conflictos.",
+    name: "Israel Abad Luján",
+    role: "Psicólogo y Psicoterapeuta",
+    bio: "Manejo de duelo, ansiedad y toma de decisiones.",
     image: "/illustrations/team-juan.svg",
     width: 180,
     height: 167,
   },
   {
-    name: "María Camila Vélez",
-    role: "Psicóloga",
-    bio: "Experta en desarrollo personal y autoestima.",
-    image: "/illustrations/team-maria.svg",
+    name: "Ximena Minaya Aguirre",
+    role: "Psicóloga y Psicoterapeuta",
+    bio: "Manejo de ansiedad, aceptación incondicional y relaciones de pareja.",
+    image: "/illustrations/team-laura.svg",
     width: 185,
     height: 167,
   },
   {
-    name: "Andrés Felipe Vargas",
-    role: "Psicólogo",
-    bio: "Especialista en orientación vocacional y coaching.",
-    image: "/illustrations/team-andres.svg",
-    width: 180,
+    name: "Eileen Sam Castañeda",
+    role: "Psicóloga y Psicoterapeuta",
+    bio: "Manejo de regulación emocional, ansiedad y relaciones interpersonales.",
+    image: "/illustrations/team-maria.svg",
+    width: 185,
     height: 167,
   },
 ];
@@ -49,10 +41,10 @@ export function TeamSection() {
     <section id="quienes-somos-equipo" className="relative bg-[#f8fbff] px-5 pb-16 pt-4 sm:px-8 lg:px-10 lg:pb-20">
       <SectionHeading
         title="Nuestro equipo"
-        subtitle="Profesionales apasionados por acompañar procesos humanos con compromiso, calidez y formación continua."
+        subtitle="Un equipo de profesionales comprometidos con acompañarte con cercanía, calidez y una mirada profesional."
       />
 
-      <div className="relative z-10 mx-auto mt-10 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="relative z-10 mx-auto mt-10 grid max-w-5xl gap-6 md:grid-cols-3">
         {team.map((member) => (
           <article
             key={member.name}

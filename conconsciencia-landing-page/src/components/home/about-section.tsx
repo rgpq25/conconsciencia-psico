@@ -19,13 +19,13 @@ export function AboutSection() {
           <SectionHeading title="Conoce más sobre nosotros" align="left" className="max-w-xl" />
           <div className="mt-7 max-w-[40rem] space-y-5 text-[1rem] font-semibold leading-8 text-[#315a82]">
             <p>
-              Somos un equipo de profesionales apasionados por acompañar procesos humanos con empatía, respeto y profesionalismo.
+              Somos un equipo de profesionales comprometidos con acompañarte desde la empatía, el respeto y la consciencia.
             </p>
             <p>
-              Creemos en el poder de la escucha, el vínculo terapéutico y el crecimiento consciente.
+              Creemos que el cambio comienza cuando podemos detenernos, tomamos consciencia de lo que nos sucede y comprendemos cómo nuestros pensamientos influyen en nuestras emociones y comportamientos.
             </p>
             <p>
-              Nuestro propósito es caminar a tu lado, brindándote un espacio seguro para que puedas comprenderte, sanar y avanzar hacia la vida que deseas.
+              Nuestro propósito es brindarte un espacio seguro para explorar lo que estás viviendo, adquirir nuevas herramientas y construir cambios que sean significativos para ti.
             </p>
           </div>
           <AppointmentButton

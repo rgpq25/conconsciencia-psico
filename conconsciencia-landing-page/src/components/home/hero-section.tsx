@@ -20,17 +20,17 @@ export function HeroSection() {
             <br />
             <span className="text-[#ff5a1f]">bienestar emocional</span>
             <br />
-            con presencia y empatía
+            con empatía y ConConsciencia.
           </h1>
           <p className="mt-9 max-w-[34rem] text-[1.07rem] font-semibold leading-8 text-[#244c78] sm:text-lg">
-            En ConConsciencia te escuchamos sin juicio, te orientamos con profesionalismo y caminamos contigo hacia una vida más plena y consciente.
+            Lo que te pasa importa. En ConConsciencia te escuchamos sin juicios, te ayudamos a comprenderte y construir nuevas formas de afrontar lo que te resulta difícil.
           </p>
           <div className="mt-9">
             <AppointmentButton />
           </div>
           <p className="mt-8 flex items-center gap-2 text-sm font-bold text-[#315a82]">
             <HeartTinyIcon className="size-5 text-[#5f93be]" />
-            Atención cálida, confidencial y personalizada
+            Espacio seguro, confidencial y personalizado
           </p>
         </div>
 

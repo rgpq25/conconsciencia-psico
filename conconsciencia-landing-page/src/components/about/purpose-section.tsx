@@ -7,7 +7,7 @@ export function PurposeSection() {
     <section className="relative bg-[#f8fbff] px-5 pb-16 pt-6 sm:px-8 lg:px-10 lg:pb-20">
       <SectionHeading
         title="Nuestro propósito"
-        subtitle="Guiamos nuestros pasos por un propósito claro que orienta todo lo que hacemos."
+        subtitle="Un propósito que nos inspira y orienta en cada proceso que acompañamos."
       />
 
       <div className="relative z-10 mx-auto mt-10 grid max-w-5xl gap-7 md:grid-cols-2">
@@ -21,7 +21,7 @@ export function PurposeSection() {
             </h3>
           </div>
           <p className="relative z-10 mt-4 max-w-[26rem] text-[0.94rem] leading-7 text-[#315a82] md:text-[0.98rem]">
-            Acompañar a las personas en sus procesos emocionales y psicológicos, ofreciendo estrategias efectivas y herramientas prácticas que favorezcan su bienestar, equilibrio y desarrollo personal.
+            Brindar acompañamiento psicológico cercano basado en la TREC, ayudando a las personas a comprender y transformar pensamientos y emociones que dificultan su bienestar, para afrontar la vida de manera más racional y saludable.
           </p>
           <svg
             viewBox="0 0 260 120"
@@ -49,7 +49,7 @@ export function PurposeSection() {
             </h3>
           </div>
           <p className="relative z-10 mt-4 max-w-[26rem] text-[0.94rem] leading-7 text-[#315a82] md:text-[0.98rem]">
-            Ser un centro psicológico reconocido por su calidad humana y profesional, promoviendo una cultura de bienestar emocional y crecimiento consciente en nuestra comunidad.
+            En los próximos 5 años, buscamos consolidarnos como un proyecto cercano y confiable de bienestar psicológico, ayudando a las personas a comprender sus emociones, cuestionar pensamientos que les generan malestar y desarrollar una forma más racional y flexible de afrontar la vida.
           </p>
           <MountainsDecor className="pointer-events-none absolute bottom-0 left-0 w-full text-[#c8dcee] opacity-70" />
         </article>

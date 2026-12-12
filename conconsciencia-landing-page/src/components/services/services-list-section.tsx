@@ -1,60 +1,27 @@
-import { SectionHeading } from "../home/section-heading";
 import { ServiceRow, type ServiceRowData } from "./service-row";
 
 const services: ServiceRowData[] = [
   {
-    title: "Terapia individual",
+    title: "Consejería psicológica",
     description:
-      "Un espacio seguro y confidencial para explorar tus emociones, comprender tu historia y desarrollar herramientas que impulsen tu bienestar y crecimiento personal. Trabajamos a tu ritmo, enfocándonos en tus necesidades y metas para ayudarte a superar desafíos y alcanzar una vida más plena y consciente.",
-    points: ["Manejo de ansiedad y estrés", "Autoestima y confianza", "Duelo y pérdidas", "Crecimiento personal"],
-    illustration: "/illustrations/service-individual.svg",
-    accent: "blue",
-  },
-  {
-    title: "Terapia de pareja",
-    description:
-      "Fortalecemos la comunicación y el vínculo desde el respeto y la empatía para construir relaciones más sanas y conscientes. Acompañamos a parejas en la resolución de conflictos, mejora de la conexión emocional y desarrollo de acuerdos que promuevan el bienestar mutuo.",
-    points: ["Comunicación asertiva", "Resolución de conflictos", "Crisis de pareja", "Mejora del vínculo"],
-    illustration: "/illustrations/service-pareja.svg",
-    accent: "orange",
-  },
-  {
-    title: "Terapia familiar",
-    description:
-      "Acompañamos a tu familia a mejorar la convivencia, resolver conflictos y fortalecer los lazos que los unen. Creamos un espacio donde cada miembro es escuchado para promover relaciones más saludables y dinámicas familiares positivas.",
-    points: ["Conflictos familiares", "Mejora en la convivencia", "Dinámicas familiares", "Apoyo en crisis"],
-    illustration: "/illustrations/service-familiar.svg",
-    accent: "blue",
-  },
-  {
-    title: "Manejo emocional",
-    description:
-      "Herramientas prácticas y efectivas para gestionar el estrés, la ansiedad y las emociones difíciles, con mayor equilibrio y bienestar. Aprenderás técnicas basadas en mindfulness, regulación emocional y autoconocimiento para vivir con más calma y claridad.",
-    points: ["Regulación emocional", "Mindfulness", "Control del estrés", "Inteligencia emocional"],
-    illustration: "/illustrations/service-manejo-emocional.svg",
-    accent: "orange",
-  },
-  {
-    title: "Orientación vocacional",
-    description:
-      "Te ayudamos a descubrir tu propósito y tomar decisiones alineadas con tu esencia y tus metas de vida. A través de procesos de exploración y autoconocimiento, identificamos tus intereses, habilidades y valores para orientar tu camino profesional o académico.",
-    points: ["Exploración de intereses", "Fortalezas y habilidades", "Toma de decisiones", "Proyecto de vida"],
+      "Un espacio de orientación y acompañamiento breve, dirigido a comprender situaciones específicas, identificar necesidades y brindar herramientas prácticas que permitan afrontar problemáticas de manera más saludable.",
+    points: ["Comunicación asertiva", "Manejo de conflictos", "Regulación emocional", "Toma de decisiones"],
     illustration: "/illustrations/service-vocacional.svg",
     accent: "blue",
   },
   {
-    title: "Desarrollo personal",
+    title: "Psicoterapia individual (adolescentes y adultos)",
     description:
-      "Acompañamiento para que descubras tu potencial, ganes claridad y construyas relaciones más sanas contigo y con los demás. Trabajamos en tu crecimiento integral para que vivas con mayor autenticidad, propósito y bienestar.",
-    points: ["Autoconocimiento", "Hábitos saludables", "Metas y propósitos", "Bienestar integral"],
-    illustration: "/illustrations/service-desarrollo-personal.svg",
+      "Un proceso de acompañamiento más profundo y continuo, pensado para comprender y trabajar aquellas dificultades que pueden estar afectando nuestro bienestar, emociones y la forma en la que nos relacionamos con nosotros mismos y con los demás. Buscamos comprender qué hay detrás de lo que sentimos y hacemos, para aprender herramientas, manejar emociones y relacionarnos de una manera más saludable y flexible.",
+    points: ["Manejo de ansiedad y estrés", "Autoaceptación incondicional", "Duelo y pérdidas", "Inteligencia emocional"],
+    illustration: "/illustrations/service-psicoterapia.svg",
     accent: "orange",
   },
   {
-    title: "Talleres y grupos",
+    title: "Espacio de supervisión",
     description:
-      "Espacios grupales para aprender, compartir y crecer junto a otras personas en un ambiente de apoyo y respeto. Nuestros talleres abordan temas de bienestar emocional y desarrollo personal con dinámicas prácticas y significativas.",
-    points: ["Talleres psicoeducativos", "Grupos de apoyo", "Charlas y conferencias", "Actividades de bienestar"],
+      "Un espacio de acompañamiento y orientación para profesionales de Psicología que buscan revisar sus casos, resolver dudas y fortalecer su práctica. A través de una mirada reflexiva y colaborativa, se busca comprender mejor a cada paciente y encontrar nuevas estrategias de intervención.",
+    points: ["Estrategias de intervención", "Grupos de apoyo", "Fortalecimiento de habilidades", "Red de soporte"],
     illustration: "/illustrations/service-talleres-grupos.svg",
     accent: "blue",
   },
@@ -62,7 +29,7 @@ const services: ServiceRowData[] = [
 
 export function ServicesListSection() {
   return (
-    <section id="servicios" className="relative bg-[#f8fbff] px-5 py-16 sm:px-8 lg:px-10 lg:py-20">
+    <section id="servicios" className="relative bg-[#f8fbff] px-5 pb-16 pt-6 sm:px-8 lg:px-10 lg:pb-20 lg:pt-8">
       <img
         src="/illustrations/pale-leaf-spray-left.svg"
         alt=""
@@ -75,11 +42,7 @@ export function ServicesListSection() {
         aria-hidden="true"
         className="pointer-events-none absolute right-0 top-16 hidden w-64 max-w-none md:block"
       />
-      <SectionHeading
-        title="Nuestros servicios"
-        subtitle="Soluciones diseñadas para acompañarte en tu bienestar emocional y personal, brindándote herramientas prácticas y apoyo profesional."
-      />
-      <div className="relative z-10 mx-auto mt-9 flex max-w-6xl flex-col gap-4 sm:gap-5 lg:gap-6">
+      <div className="relative z-10 mx-auto flex max-w-6xl flex-col gap-4 sm:gap-5 lg:gap-6">
         {services.map((service) => (
           <ServiceRow key={service.title} {...service} />
         ))}
