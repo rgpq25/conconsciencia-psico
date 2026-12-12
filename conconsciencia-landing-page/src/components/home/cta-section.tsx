@@ -2,7 +2,7 @@ import { AppointmentButton } from "./appointment-button";
 
 export function CtaSection() {
   return (
-    <section className="bg-[#f8fbff] px-5 py-5 sm:px-8 lg:px-10">
+    <section className="bg-gradient-to-b from-[#fbfdff] to-[#f8fbff] px-5 py-5 sm:px-8 lg:px-10">
       <div className="relative mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 overflow-hidden rounded-[2rem] bg-gradient-to-r from-[#fff1e6] via-[#fff8f3] to-[#ffe7d6] px-7 py-8 sm:px-12 lg:flex-row lg:items-center lg:px-12">
         <div className="absolute -left-14 -top-12 h-56 w-56 rounded-full border border-white/80 opacity-80" aria-hidden="true" />
         <div className="relative z-10">

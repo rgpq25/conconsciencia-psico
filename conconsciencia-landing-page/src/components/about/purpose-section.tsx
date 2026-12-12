@@ -4,7 +4,7 @@ import { EyeIcon, MountainsDecor } from "./about-illustrations";
 
 export function PurposeSection() {
   return (
-    <section className="relative bg-[#f8fbff] px-5 pb-16 pt-6 sm:px-8 lg:px-10 lg:pb-20">
+    <section className="relative bg-gradient-to-b from-[#fbfdff] via-[#f8fbff] to-[#fbfdff] px-5 pb-16 pt-6 sm:px-8 lg:px-10 lg:pb-20">
       <SectionHeading
         title="Nuestro propósito"
         subtitle="Un propósito que nos inspira y orienta en cada proceso que acompañamos."
