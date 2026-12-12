@@ -75,7 +75,7 @@ export function SiteHeader({ currentPath = "/" }: SiteHeaderProps) {
 
           <a
             href="/#contacto"
-            className="inline-flex items-center justify-center rounded-full bg-[#ff5a1f] px-8 py-4 text-base font-extrabold text-white shadow-[0_14px_28px_rgba(255,90,31,0.28)] transition duration-300 hover:-translate-y-0.5 hover:bg-[#ff6c36]"
+            className="inline-flex items-center justify-center rounded-full bg-[#ff5a1f] whitespace-nowrap px-6 py-3 text-[0.95rem] font-extrabold text-white shadow-[0_12px_24px_rgba(255,90,31,0.26)] transition duration-300 hover:-translate-y-0.5 hover:bg-[#ff6c36]"
           >
             Agenda tu sesión
           </a>
